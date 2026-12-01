@@ -12,7 +12,7 @@ Qlik é uma ferramenta de BI que permite exibir, analisar e conectar dados de fo
 
 Qlik 
 
-Arquivo "RESTDB_IO.qvf" conectado na minha nuvem via api service restdb.io atualizado ano base 2024 até dia 07/06/24.
+Arquivo "RESTDB_IO.qvf" conectado na minha nuvem via api service restdb.io atualizado ano base 2026.
 
 ![Alt text](https://res.cloudinary.com/dsiexpoig/image/upload/v1718039983/qulick_h6w9xm.jpg) 
 
